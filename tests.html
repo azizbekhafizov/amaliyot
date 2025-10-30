@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testlar | MediaLiteracy</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- 🔹 HEADER -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="Logo">
+        <h1>Media<span>Literacy</span></h1>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="video-lessons.html">Video darslar</a>
+        <a href="tests.html" class="active">Testlar</a>
+        <a href="guides.html">Qo‘llanmalar</a>
+        <a href="about.html">Loyiha haqida</a>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </header>
+
+  <!-- 🔹 HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h2>🧩 Bilimingizni sinab ko‘ring</h2>
+      <p>Media savodxonlik bo‘yicha qisqa test topshiriqlarini bajaring.</p>
+    </div>
+  </section>
+
+  <!-- 🔹 TEST CONTENT -->
+  <section class="tests container">
+    <div id="testContainer" class="test-card">
+      <h3 id="questionText">Savol yuklanmoqda...</h3>
+      <div id="options" class="options"></div>
+
+      <button id="nextBtn" class="btn next-btn" disabled>Keyingi savol</button>
+      <p id="progressText" class="progress"></p>
+    </div>
+
+    <div id="resultContainer" class="result-card hidden">
+      <h3>✅ Natijangiz</h3>
+      <p id="resultText"></p>
+      <button id="restartBtn" class="btn">Qayta boshlash</button>
+    </div>
+  </section>
+
+  <!-- 🔹 FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 MediaLiteracy Platformasi. Barcha huquqlar himoyalangan.</p>
+      <p>Azizbek Developer tomonidan ishlab chiqilgan 💻</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/test.js"></script>
+</body>
+</html>

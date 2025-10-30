@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kirish yoki Ro‘yxatdan o‘tish | MediaLiteracy</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-box">
+        <h2 id="form-title">Kirish</h2>
+
+        <form id="auth-form">
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Email kiriting" required />
+          </div>
+
+          <div class="input-group">
+            <label for="password">Parol</label>
+            <input type="password" id="password" placeholder="Parol kiriting" required />
+          </div>
+
+          <div id="extra-field" class="hidden">
+            <label for="confirmPassword">Parolni tasdiqlang</label>
+            <input type="password" id="confirmPassword" placeholder="Parolni qayta kiriting" />
+          </div>
+
+          <button type="submit" id="submit-btn">Kirish</button>
+        </form>
+
+        <p class="switch-text">
+          Hisob yo‘qmi?
+          <a href="#" id="switch-link">Ro‘yxatdan o‘tish</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+  </body>
+</html>
